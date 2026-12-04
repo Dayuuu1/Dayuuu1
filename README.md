@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════ BANNER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Dayuuu1&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Systems%20Engineer%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20SysAdmin&descAlignY=58&descSize=18" alt="banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Dayuuu1&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Systems%20Engineer%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20SysAdmin&descAlignY=64&descSize=18" alt="banner" />
 </p>
  
 <p align="center">
